@@ -25,7 +25,7 @@ El Vault le manda sus eventos a PTA por syslog. PTA los analiza y las alertas se
 
 | Servidor | IP | Función | Sistema operativo |
 |---|---|---|---|
-| `O2SECURITYDC01` | 192.168.100.30 | Controlador de dominio, DNS y hora | Windows Server 2025 |
+| `O2SECURITYDC01` | 192.168.100.30 | Controlador de dominio, DNS, hora y CA | Windows Server 2025 |
 | `O2SECURITYV01` | 192.168.100.31 | Vault principal | Windows Server 2025 |
 | `O2SECURITYP01` | 192.168.100.32 | PVWA y CPM | Windows Server 2025 |
 | `O2SECURITYPS01` | 192.168.100.33 | PSM | Windows Server 2025 |
@@ -54,7 +54,7 @@ La licencia de mi Vault no incluye PTA. La de PTA me la entregaron en un archivo
 | 2 | [Registro DNS y hora](docs/02-dns-y-hora.md) | Terminado |
 | 3 | [Paquetes previos y revisión del instalador](docs/03-paquetes-e-instalador.md) | Terminado |
 | 4 | [Instalación de PTA](docs/04-instalacion-pta.md) | Terminado |
-| 5 | Certificados de PTA y del PVWA | Pendiente |
+| 5 | [Certificados de PTA y del PVWA](docs/05-certificados.md) | Terminado |
 | 6 | Asistente de configuración: conexión con el Vault y el PVWA | Pendiente |
 | 7 | Carga de la licencia de PTA | Pendiente |
 | 8 | Envío de eventos del Vault a PTA | Pendiente |
