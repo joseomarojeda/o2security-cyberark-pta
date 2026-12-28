@@ -1,0 +1,20 @@
+# Licencias
+[Ll]icense*.xml
+
+# Llaves, certificados y credenciales
+*.key
+*.pem
+*.pfx
+*.p12
+*.jks
+*.pass
+*.cred
+user.ini
+
+# Instaladores
+*.rpm
+*.tgz
+*.tar.gz
+*.zip
+*.iso
+pta_installer.sh
