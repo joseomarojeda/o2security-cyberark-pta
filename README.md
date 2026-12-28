@@ -51,7 +51,7 @@ La licencia de mi Vault no incluye PTA. La de PTA me la entregaron en un archivo
 | # | Paso | Estado |
 |---|---|---|
 | 1 | [Máquina virtual e instalación de Linux](docs/01-instalacion-linux.md) | Terminado |
-| 2 | Registro DNS y hora | Pendiente |
+| 2 | [Registro DNS y hora](docs/02-dns-y-hora.md) | Terminado |
 | 3 | Paquetes previos y revisión del instalador | Pendiente |
 | 4 | Instalación de PTA | Pendiente |
 | 5 | Certificados de PTA y del PVWA | Pendiente |
