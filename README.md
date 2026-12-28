@@ -30,14 +30,14 @@ El Vault le manda sus eventos a PTA por syslog. PTA los analiza y las alertas se
 | `O2SECURITYP01` | 192.168.100.32 | PVWA y CPM | Windows Server 2025 |
 | `O2SECURITYPS01` | 192.168.100.33 | PSM | Windows Server 2025 |
 | `O2SECURITYDR01` | 192.168.100.34 | DR Vault | Windows Server 2025 |
-| `O2SECURITYPTA01` | 192.168.100.35 | PTA (nuevo) | Linux, instalación mínima |
+| `O2SECURITYPTA01` | 192.168.100.36 | PTA (nuevo) | Oracle Linux 9.8 |
 
 Todos son máquinas virtuales de VMware. PTA es el único servidor Linux del laboratorio.
 
 ## Requisitos de PTA
 
 - Linux de la familia Red Hat en instalación mínima, sin paquetes adicionales.
-- 8 vCPU, 16 GB de RAM y 500 GB de disco. En el laboratorio el disco es thin, así que solo ocupa lo que se va usando.
+- 8 vCPU, 16 GB de RAM y 500 GB de disco.
 - La hora sincronizada con el resto de los servidores.
 - Comunicación con el Vault por el puerto 1858 y con el PVWA por el 443.
 - Licencia de PTA.
@@ -50,8 +50,8 @@ La licencia de mi Vault no incluye PTA. La de PTA me la entregaron en un archivo
 
 | # | Paso | Estado |
 |---|---|---|
-| 1 | Máquina virtual e instalación de Linux | Pendiente |
-| 2 | Red, nombre, hora y registro DNS | Pendiente |
+| 1 | [Máquina virtual e instalación de Linux](docs/01-instalacion-linux.md) | Terminado |
+| 2 | Registro DNS y hora | Pendiente |
 | 3 | Paquetes previos y revisión del instalador | Pendiente |
 | 4 | Instalación de PTA | Pendiente |
 | 5 | Certificados de PTA y del PVWA | Pendiente |
