@@ -45,7 +45,7 @@ En Time & Date elegí la zona horaria de la Ciudad de México. Al crear el usuar
 
 ## Cambio de kernel
 
-Oracle Linux arranca con su propio kernel, UEK. Lo cambié por RHCK, el compatible con Red Hat (hallazgo #2):
+Oracle Linux arranca con su propio kernel, UEK. Lo cambié por RHCK, el compatible con Red Hat (hallazgo #1):
 
 ```bash
 uname -r
